@@ -19,4 +19,9 @@ Using machine learning, we need to develop a model that predicts the price of a 
 
 Dataset: Car Price Prediction Dataset
 
-**4.Target Variable**: price
+**4. Target Variable**: price
+
+**5. Final Conclusion**
+
+In this project, we developed a Car Price Prediction model using five different machine learning regression algorithms: Linear Regression, Decision Tree Regressor, Random Forest Regressor, Gradient Boosting Regressor and Support Vector Regressor (SVR).
+Among all five models, Random Forest Regressor achieved the best performance, with an R² score of 0.9537, MSE of 3,652,598 and MAE of 1,380.93. It performed better than the other models by providing a higher R² score and lower prediction errors.
